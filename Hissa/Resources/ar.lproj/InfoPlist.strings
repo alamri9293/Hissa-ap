@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "حصة";
+"CFBundleName" = "حصة";
+"NSMicrophoneUsageDescription" = "حصة يسجّل محاضراتك عشان تعيد سماعها وتلخّصها.";
+"NSCameraUsageDescription" = "حصة يصوّر السبورة ويربط كل صورة بالثانية اللي انأخذت فيها.";

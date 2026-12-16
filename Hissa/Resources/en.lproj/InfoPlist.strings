@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Hissa";
+"CFBundleName" = "Hissa";
+"NSMicrophoneUsageDescription" = "Hissa records your lectures so you can replay and summarize them.";
+"NSCameraUsageDescription" = "Hissa photographs the whiteboard and pins each photo to the second it was taken.";
